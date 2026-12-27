@@ -1,3 +1,7 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
 export default defineConfig({
-  base: '/forza-horizon/', // اسم المستودع الخاص بك
+  plugins: [react()],
+  base: '/forza-horizon/',  // اسم المستودع الخاص بك
 })
